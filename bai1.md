@@ -1,7 +1,7 @@
 # Bài 1: Tìm phần còn thiếu trong một yêu cầu
 
-Họ tên: ...
-Lớp: ...
+- Họ tên: Triệu Quốc Bình
+- Lớp: KS24-CNTT2
 
 Đọc `YEU_CAU_nhap.md` rồi điền vào hai phần dưới. Bài này chủ yếu là đọc và viết.
 
